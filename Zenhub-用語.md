@@ -12,8 +12,7 @@ Issue起票時はここに投入される。(指定すればIssued,In Progress�
 
 * Closed
 完了したIssue。
-コミット時にclose ＃○○(Issue番号)をコミットメッセージに含めてプッシュした場合、自動的にCloseされる。 その他のcloseするコメント https://qiita.com/maeda_t/items/d9ef98bf651bd491b16d
-後述のMilestone、Estimateを設定したIssueがcloseされると、バーンダウンチャートが更新される
+コミット時にclose ＃○○(Issue番号)をコミットメッセージに含めてプッシュした場合、自動的にCloseされる。 その他のcloseするコメント 後述のMilestone、Estimateを設定したIssueがcloseされると、バーンダウンチャートが更新される
 
 * Epic
 ある機能を実現するために必要な、いくつかのIssueをまとめたもの
