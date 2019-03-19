@@ -14,12 +14,12 @@ Issue起票時はここに投入される。(指定すればIssued,In Progress�
 完了したIssue。
 コミット時にclose ＃○○(Issue番号)をコミットメッセージに含めてプッシュした場合、自動的にCloseされる。 その他のcloseするコメント 後述のMilestone、Estimateを設定したIssueがcloseされると、バーンダウンチャートが更新される
 
-* Epic
+# Epic
 ある機能を実現するために必要な、いくつかのIssueをまとめたもの
 
-* Milestone
+# Milestone
 スプリントの終了日(納期)
 各Issueに後述のEstimateとセットで登録することで、バーンダウンチャート等で進捗をグラフ化出来る
 
-* Estimate
+# Estimate
 Issueの完了までにかかる見積りポイント 通常はストーリー(全Issue)中の相対的な割合を設定しますが、テスト的に日数で設定しています。
