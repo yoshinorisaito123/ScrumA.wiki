@@ -1,7 +1,7 @@
 * Pipeline
 Issueの実行フロー
 
-* Request - 依頼
+* * Request - 依頼
 Issue起票時はここに投入される。(指定すればIssued,In Progressにも設定可能) 実行するかどうか未定のものも含まれる。
 
 * Issued - 実行予定
