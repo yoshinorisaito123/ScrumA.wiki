@@ -1,4 +1,4 @@
-# * Pipeline
+#Pipeline
 Issueの実行フロー
 
 * Request - 依頼
